@@ -1,0 +1,7 @@
+mountpoints:
+  /:
+    url: https://content.da.live/siva900990/adobe-commerce-sample/
+    type: markup
+
+folders:
+  /products/: /products/default
